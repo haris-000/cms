@@ -1,0 +1,68 @@
+Courier Management System 
+
+Database name: courier_management_system_db
+
+----------------------------------------------------------------------------------------------------------------------------
+                                                                  ADMIN
+----------------------------------------------------------------------------------------------------------------------------
+http://localhost:82/E-Project/courier%20management%20system/admin
+
+Login Details:
+
+h20610200@gmail.com
+Admin@123
+
+Dashboard
+Branch: Create, Read, Update & Delete
+Agent: Create, Read, Update & Delete
+User: Read
+Parcel: Create, Read, Update & Delete and also update parcel status
+Tracking: track parcel by tracking Id
+Report: generate excel sheet between date range
+profile: read & update
+logout
+
+
+
+----------------------------------------------------------------------------------------------------------------------------
+                                                                  AGENT
+----------------------------------------------------------------------------------------------------------------------------
+http://localhost:82/E-Project/courier%20management%20system/agent
+
+Login Details:
+
+Agent
+Anoosha@gmail.com
+Agent123!
+
+Dashboard
+Parcel: Create, Read, Update & Delete and also update parcel status
+Tracking: track parcel by tracking Id
+Report: generate excel sheet between date range
+profile: read
+logout
+
+
+
+---------------------------------------------------------------------------------------------------------------------------
+                                                                  USER
+---------------------------------------------------------------------------------------------------------------------------
+http://localhost:82/E-Project/courier%20management%20system/user/public
+
+Register
+Login
+Reset Password
+Home Page
+Tracking Page: track parcel by tracking Id
+Update Profile
+Report: generate excel sheet between date range
+
+Already create one account:
+
+Login Details:
+h20610200@gmail.com
+user123
+
+
+Note: Replace port(82) from your xammp port
+Also replace port from http://localhost:82/E-Project/courier%20management%20system/user/public/forgetpass.php
